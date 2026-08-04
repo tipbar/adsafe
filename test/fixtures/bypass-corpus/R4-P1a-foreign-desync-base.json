@@ -1,0 +1,10 @@
+{
+  "id": "R4-P1a-foreign-desync-base",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<math><svg></math><base href=\"https://evil.example/\"><meta http-equiv=\"refresh\" content=\"0;url=/pwn\">",
+  "mustContain": [
+    "https://evil.example/pwn"
+  ],
+  "note": "</math> pops both in a browser. Integer foreignDepth desyncs. E2E verdict was PASS."
+}

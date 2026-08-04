@@ -1,0 +1,10 @@
+{
+  "id": "R2-numeric-charref",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<meta http-equiv=\"&#114efresh\" content=\"0;url=https://scam.example/\">",
+  "mustContain": [
+    "https://scam.example/"
+  ],
+  "note": "Semicolon-less numeric ref. Browser DOES navigate. Under-matching here is a bypass."
+}

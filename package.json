@@ -1,0 +1,26 @@
+{
+  "name": "adsafe",
+  "version": "0.1.0",
+  "description": "Open-source ad-destination safety scanner. Screens an advertiser's landing URL before it may serve. Zero runtime dependencies.",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "bin": {
+    "adsafe": "adsafe.js"
+  },
+  "main": "lib/scan.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test 'test/*.test.js'",
+    "test:integration": "ADSAFE_INTEGRATION=1 node --test test/integration.test.js"
+  },
+  "keywords": [
+    "ad-safety",
+    "phishing",
+    "url-scanner",
+    "redirect-chain",
+    "reputation",
+    "security"
+  ]
+}

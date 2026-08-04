@@ -1,0 +1,10 @@
+{
+  "id": "R4-P2a-breakout-list-base",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<svg><p><base href=\"https://evil.example/\"><meta http-equiv=\"refresh\" content=\"0;url=/pwn\">",
+  "mustContain": [
+    "https://evil.example/pwn"
+  ],
+  "note": "<p> is on the 43-tag foreign-content breakout list; only <meta> resets foreignDepth today. E2E verdict was PASS."
+}

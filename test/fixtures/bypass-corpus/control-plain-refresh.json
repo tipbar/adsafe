@@ -1,0 +1,10 @@
+{
+  "id": "control-plain-refresh",
+  "group": "mustNotRegress",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<meta http-equiv=\"refresh\" content=\"0;url=/real\">",
+  "mustContain": [
+    "https://advertiser.example/real"
+  ],
+  "note": "The control. A union that contains everything is useless if it stops finding the ordinary case."
+}

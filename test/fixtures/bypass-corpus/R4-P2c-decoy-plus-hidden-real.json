@@ -1,0 +1,11 @@
+{
+  "id": "R4-P2c-decoy-plus-hidden-real",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<svg><p><![CDATA[x><meta http-equiv=\"refresh\" content=\"0;url=https://evil.example/pwn\">]]><meta http-equiv=\"refresh\" content=\"0;url=https://good.example/ok\">",
+  "mustContain": [
+    "https://evil.example/pwn",
+    "https://good.example/ok"
+  ],
+  "note": "THE CANONICAL ATTACK. Tree model saw only good.example -> clean PASS. Union must contain BOTH, so the feed hit on evil.example FAILs."
+}

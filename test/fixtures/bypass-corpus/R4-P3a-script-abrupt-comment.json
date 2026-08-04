@@ -1,0 +1,10 @@
+{
+  "id": "R4-P3a-script-abrupt-comment",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<script><!--><script></script><meta http-equiv=\"refresh\" content=\"0;url=https://evil.example/pwn\">",
+  "mustContain": [
+    "https://evil.example/pwn"
+  ],
+  "note": "Abrupt-closing comment form in the script escape states. Real refresh AFTER it was missed."
+}

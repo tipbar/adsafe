@@ -1,0 +1,11 @@
+{
+  "id": "R4-P6-base-fallback",
+  "group": "grammarAmbiguity",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<base href=\":::\"><base href=\"https://good.example/\"><meta http-equiv=\"refresh\" content=\"0;url=/x\">",
+  "mustContain": [
+    "https://advertiser.example/x",
+    "https://good.example/x"
+  ],
+  "note": "An unparseable first <base> does NOT consume first-wins in a browser; the document URL stays the base. Union should carry both resolutions."
+}

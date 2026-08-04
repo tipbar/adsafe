@@ -1,0 +1,10 @@
+{
+  "id": "R2-template",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<head><template><meta http-equiv=\"refresh\" content=\"0;url=/approved\"></template></head><body>scam</body>",
+  "mustContain": [
+    "https://advertiser.example/approved"
+  ],
+  "note": "Browser IGNORES it (inert DocumentFragment). Union includes it anyway — over-matching is safe. Round-3 fix made the tree model correctly skip it."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "R4-P4-named-ref-munch",
+  "group": "grammarAmbiguity",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<meta http-equiv=\"refresh\" content=\"0;url=https://advertiser.example/a&ltcc;b\">",
+  "mustContain": [
+    "https://advertiser.example/a%E2%AA%A6b"
+  ],
+  "note": "DIFFERENT CLASS from region inertness: two decodings of the same bytes. Rule for the implementer — when the decoding is ambiguous, put BOTH spellings in the union. Do not pick.",
+  "correction": "Source corpus recorded https://advertiser.example/a%E2%8B%A6b. The WHATWG named character reference table decodes &ltcc; to U+2AA6, whose UTF-8 percent-encoding is %E2%AA%A6; U+22E6 is a different character. Corrected here and verified against https://html.spec.whatwg.org/entities.json."
+}

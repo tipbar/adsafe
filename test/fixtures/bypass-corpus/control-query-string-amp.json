@@ -1,0 +1,10 @@
+{
+  "id": "control-query-string-amp",
+  "group": "mustNotRegress",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<meta http-equiv=\"refresh\" content=\"0;url=https://advertiser.example/p?a=1&amp=2\">",
+  "mustContain": [
+    "https://advertiser.example/p?a=1&amp=2"
+  ],
+  "note": "The legacy attribute-value exception. Over-decoding `&amp` here would point the scan at a URL nobody serves. Honest advertiser URLs must survive intact."
+}

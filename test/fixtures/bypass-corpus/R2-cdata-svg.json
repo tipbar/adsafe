@@ -1,0 +1,10 @@
+{
+  "id": "R2-cdata-svg",
+  "group": "regionInertness",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<svg><![CDATA[>\n<meta http-equiv=\"refresh\" content=\"0;url=/approved\">\n]]></svg><h1>scam</h1>",
+  "mustContain": [
+    "https://advertiser.example/approved"
+  ],
+  "note": "Browser treats as TEXT. Union includes it anyway."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "R4-P5-nbsp-trim",
+  "group": "grammarAmbiguity",
+  "documentUrl": "https://advertiser.example/land",
+  "html": "<meta http-equiv=\"refresh\" content=\"0;url=https://advertiser.example/p \">",
+  "mustContain": [
+    "https://advertiser.example/p%C2%A0"
+  ],
+  "note": ".trim() strips Unicode whitespace the URL parser keeps, so a trailing NBSP used to produce two spellings from one honest tag. The shared declarative refresh steps have no trailing-whitespace strip at all — urlString runs to the end of the value and goes straight to the URL parser, which strips only leading/trailing C0 controls and U+0020 SPACE. The model no longer trims and the union no longer carries the trimmed spelling; %C2%A0 is the one destination, and it is what a visitor opens."
+}
