@@ -10,7 +10,7 @@ Zero dependencies, Node 18+.
 </div>
 
 ```console
-$ npx adsafe check https://example.com
+$ node adsafe.js check https://example.com
 adsafe 0.1.0, PASS
   input:  https://example.com
   final:  https://example.com
@@ -50,11 +50,14 @@ Requires Node.js >= 18.
 ## Usage
 
 ```sh
-npx adsafe check <url> [--json]
-npx adsafe compare <old-snapshot.json> <url> [--json]
+node adsafe.js check <url> [--json]
+node adsafe.js compare <old-snapshot.json> <url> [--json]
 ```
 
-From a clone, `node adsafe.js` takes the same arguments.
+Run it from a clone. **adsafe is deliberately not published to npm, so there is no
+`npx adsafe` to run** — a scanner whose whole value is that you can read every line
+before it executes should not ask you to fetch an unread package from a registry.
+Clone it, read it, run it.
 
 `--json` emits the full structured report (redirect hops, TLS detail, per-feed
 results, domain age, snapshot, verdict, reasons) for machine consumption in CI.
@@ -176,7 +179,7 @@ npm test             # or: node --test 'test/*.test.js'
 ADSAFE_INTEGRATION=1 node --test test/integration.test.js
 
 # Scan anything:
-npx adsafe check https://example.com --json
+node adsafe.js check https://example.com --json
 ```
 
 There is nothing to install and nothing to trust beyond Node itself and the code
